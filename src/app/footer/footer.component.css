@@ -1,0 +1,23 @@
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+
+  padding: 0.75rem 1.5rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: linear-gradient(to bottom, #e8dfd1, #d9cfbf);
+  color: #2c2622;
+
+  border-top: 2px solid #b5523b;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.1);
+
+  font-size: 0.8rem;
+
+  z-index: 1000; /* keeps it above content */
+} 

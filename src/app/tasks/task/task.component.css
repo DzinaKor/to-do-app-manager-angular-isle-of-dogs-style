@@ -1,0 +1,43 @@
+article {
+  padding: 1rem;
+  color: #2c2622;
+  background-color: #e8dfd1;
+  border-left: 3px solid #b5523b;
+  background-image: linear-gradient(
+    rgba(0,0,0,0.02),
+    rgba(0,0,0,0.02)
+  );
+}
+
+h2 {
+  margin: 0;
+  color: #2c2622;
+}
+
+time {
+  color: #6f7d60;
+}
+
+.actions {
+  text-align: right;
+  margin: 0;
+}
+
+.actions button {
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background-color: #6f7d60;
+  color: #f4efe6;
+  border-radius: 4px;
+  padding: 0.5rem 1.5rem;
+  border: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.actions button:hover,
+.actions button:active {
+  background-color: #c46a4f;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
+}

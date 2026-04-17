@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  height: auto;
+  min-height: 100%;
+}
+
+body {
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+  background:
+  linear-gradient(
+    to bottom,
+   #d8cfc2,
+   #c9bfae
+  );  
+  color: #d8cfc2;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
